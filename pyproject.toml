@@ -1,9 +1,11 @@
 [project]
-name = "desafio-2-pln-i"
+name = "desafio-3-pln-i"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
-requires-python = ">=3.12"
+# TensorFlow 2.16.2 es compatible con CPython 3.12; se acota el rango
+# para evitar intentar instalar esta versión en Python 3.13 o superior.
+requires-python = ">=3.12,<3.13"
 dependencies = [
     "beautifulsoup4>=4.15.0",
     "ebooklib>=0.20",
@@ -14,8 +16,10 @@ dependencies = [
     "nbformat>=5.10.4",
     "nltk>=3.10.0",
     "notebook>=7.6.1",
-    "numpy>=2.5.1",
+    "numpy>=1.26,<2.0",
     "pandas>=3.0.3",
     "plotly>=6.9.0",
+    "pypdf>=6.0.0",
     "scikit-learn>=1.9.0",
+    "tensorflow==2.16.2",
 ]
